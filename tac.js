@@ -73,7 +73,7 @@ const enableboxes=()=>{
     for(let bo of box){
         bo.disabled=false;
           bo.innerText="";
-          bo.style.backgroundColor="aqua";
+          bo.style.backgroundColor="";
     }
     winner.innerHTML="Winner";
 };
