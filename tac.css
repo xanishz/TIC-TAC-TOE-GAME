@@ -117,3 +117,29 @@ box-shadow: 0 0 2rem rgba(17,17,17,.5);
         color: rgb(24, 205, 250);
     }
 }
+@media (max-width: 600px) {
+
+    body {
+        min-height: 100vh;
+    }
+
+    h2 {
+        left: 0;
+        margin: 20px auto;
+    }
+
+    #showwin {
+        position: static;
+        height: 20vmin;
+        width: 60vmin;
+        margin: 20px auto;
+    }
+
+    #newbtn, #rstbtn {
+        position: static;
+        margin: 10px;
+        height: 10vmin;
+        width: 25vmin;
+        font-size: 3vmin;
+    }
+}
