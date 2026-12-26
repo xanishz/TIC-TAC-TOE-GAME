@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    background-color: rgba(57, 236, 72, 0.945);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+
+}
+h2{
+    background-color: rgb(247, 247, 19);
+    box-shadow: 0 0 1.5vmin rgb(218, 250, 34);
+    height: 1.5em;
+    width: 40vmin;
+    position: relative;
+    left: 10vmin;
+    padding-top: 1vmin;
+    border-radius: 2vmin;
+}
+.container{
+    margin-top: 5vmin;
+ display: flex;
+height: 65vmin;
+width: 65vmin;
+background-color: aqua;
+align-items: center;
+text-align: center;
+justify-content: center;
+border-radius: 4vmin;
+box-shadow: 0 0 2rem rgba(17,17,17,.5);
+
+
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    justify-content: center;
+   gap: 1.5vmin;
+
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 3vmin;
+    font-size: 10vmin;
+    border: none;
+    box-shadow: 0 0 1rem rgb(17, 17, 17, .5);
+    color: rgb(248, 93, 93);
+    background-color: rgb(92, 252, 252);
+}
+#rstbtn{
+    height: 6vmin;
+    width: 16vmin;
+    padding: 1vmin;
+    font-size: 2.3vmin;
+    border-radius: 1.2vmin;
+    border: none;
+    background-color: rgb(255, 0, 0);
+    box-shadow: 0 0 1.8vmin rgb(253, 0, 0);
+    color: wheat;
+    font-weight: 650;
+    position: relative;
+    bottom: 25vmin;
+    left: 5vmin;
+}
+#newbtn{
+    height: 6vmin;
+    width: 16vmin;
+    padding: 1vmin;
+    font-size: 2.3vmin;
+    border-radius: 1.2vmin;
+    border: none;
+    background-color: rgb(51, 219, 248);
+    box-shadow: 0 0 1.8vmin rgb(13, 13, 14);
+    color: rgb(19, 19, 18);
+    font-weight: 650;
+    position: relative;
+    right: 5vmin;
+    bottom: 25vmin;
+}
+#showwin{
+    height: 30vmin;
+    width: 60vmin;
+    background-color: rgb(243, 143, 159);
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 55vmin;
+    border-radius: 5vmin;
+    /* visibility: hidden;  */
+    right: 68vmin;
+    font-size: 6vmin;
+    box-shadow: 0 0 1.5vmin rgb(12, 12, 12);
+}
+.newshowwin{
+    color: rgb(23, 23, 24);
+    font-size:8vmin ;
+    visibility:visible;
+    animation: textsize 1s 1;
+}
+@keyframes textsize{
+    from{
+        font-size: 0vmin;
+        color: rgb(236, 45, 45);
+    }
+    to{
+        font-size: 8vmin;
+        color: rgb(24, 205, 250);
+    }
+}
